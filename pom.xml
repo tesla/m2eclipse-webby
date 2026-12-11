@@ -36,7 +36,7 @@
     <commons-discovery.version>0.5</commons-discovery.version>
     <commons-logging.version>1.4.0</commons-logging.version>
     <jdom2.version>2.0.6.1</jdom2.version>
-    <jaxen.version>2.0.6</jaxen.version>
+    <jaxen.version>2.1.0</jaxen.version>
     <!-- 3.3+ requires commons-io and javax.inject, which the m2e Maven runtime does not provide -->
     <maven-filtering.version>3.2.0</maven-filtering.version>
 
